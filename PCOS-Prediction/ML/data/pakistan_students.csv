@@ -1,0 +1,639 @@
+age,height_cm,weight_kg,periods,hair_score,family_pcos,pcos
+22,165.1,71.0,Regular,25,No,Maybe
+22,161.5,49.0,Regular,7,No,No
+23,160.0,63.0,Regular,11,No,No
+21,152.4,55.0,Irregular,7,No,No
+22,165.1,68.0,Regular,7,No,No
+23,175.3,68.0,Regular,7,Yes,No
+23,167.6,55.0,Regular,12,No,No
+23,166.4,52.0,Irregular,13,No,Maybe
+23,165.1,65.0,Irregular,15,Yes,Yes
+19,158.5,65.0,Regular,7,No,No
+23,158.5,50.0,Regular,10,No,Yes
+20,152.4,56.0,Irregular,7,No,No
+20,147.0,60.0,Regular,16,No,No
+19,160.0,56.0,I am not sure,12,No,Maybe
+20,164.6,60.0,Regular,10,No,No
+19,154.9,70.0,Regular,7,Yes,No
+20,152.4,38.0,Regular,15,No,No
+20,147.3,41.0,Regular,23,Maybe,No
+20,149.4,48.0,Regular,12,Yes,No
+21,163.0,73.0,I am not sure,20,No,Yes
+20,160.0,51.0,Regular,10,No,No
+21,167.6,72.0,Regular,15,No,No
+20,165.1,56.0,Irregular,17,No,No
+21,157.5,53.0,Regular,7,No,No
+20,160.0,60.0,I am not sure,16,No,No
+19,162.6,66.0,Regular,18,No,No
+19,155.0,50.4,Regular,7,No,No
+19,154.9,45.0,Irregular,13,No,Maybe
+22,157.5,70.0,Irregular,13,No,Yes
+21,158.5,58.0,Regular,16,Yes,No
+19,173.7,68.4,I am not sure,22,No,No
+25,162.6,50.0,Regular,18,No,No
+20,157.5,50.0,Regular,16,No,No
+26,154.9,86.0,Irregular,20,Maybe,No
+19,152.4,46.0,Irregular,12,No,No
+20,162.6,49.0,Regular,18,No,No
+22,160.0,43.0,Regular,18,Yes,No
+20,151.0,45.0,Regular,11,Maybe,No
+20,152.2,50.0,Regular,10,No,No
+21,164.6,45.0,Regular,10,No,No
+19,162.6,50.0,Regular,26,Maybe,No
+19,152.4,41.0,Regular,16,Maybe,No
+20,161.5,45.0,Regular,16,No,No
+20,157.5,36.0,Regular,26,No,No
+19,146.3,43.0,Regular,7,No,Maybe
+19,160.0,53.0,Regular,7,No,No
+19,157.5,50.0,Regular,7,No,No
+26,170.2,104.0,Regular,10,No,Yes
+21,158.5,60.0,Regular,11,No,No
+20,162.6,45.0,I am not sure,16,No,Maybe
+20,162.6,52.0,Regular,7,No,No
+19,154.9,38.0,I am not sure,17,No,No
+20,157.0,38.0,Regular,11,No,No
+19,167.6,52.0,Irregular,16,No,No
+21,165.1,54.0,Regular,18,No,No
+20,158.5,49.0,I am not sure,14,No,No
+21,144.8,48.0,Regular,25,Maybe,No
+20,161.5,55.0,Irregular,20,No,No
+20,152.4,49.0,Irregular,10,Yes,No
+21,154.9,49.0,Regular,11,No,No
+21,155.1,52.0,Regular,7,No,No
+20,155.4,41.0,Irregular,13,No,No
+21,152.4,70.0,Irregular,16,Maybe,Yes
+20,144.8,43.0,Regular,11,No,No
+19,161.5,58.0,Irregular,28,Yes,No
+20,167.6,50.0,Regular,7,No,No
+21,157.5,53.0,Irregular,15,No,Maybe
+22,147.3,46.0,Regular,17,Yes,No
+20,154.9,44.0,Regular,7,No,No
+21,167.6,55.0,Regular,7,No,No
+19,164.6,46.0,Regular,7,No,No
+19,154.9,65.0,Regular,7,No,No
+20,162.6,70.0,Irregular,7,No,Maybe
+21,157.5,56.0,I am not sure,15,Maybe,No
+22,157.5,69.0,I am not sure,10,No,Maybe
+20,160.0,44.0,Regular,12,No,No
+20,157.5,43.0,I am not sure,26,No,No
+18,167.6,54.0,Regular,12,No,No
+20,162.0,61.0,Irregular,21,Maybe,Maybe
+22,152.4,65.0,Irregular,14,No,Yes
+21,165.1,40.0,Irregular,13,No,No
+20,172.7,74.0,Regular,18,Yes,No
+19,163.0,60.0,Regular,18,No,No
+21,167.6,67.0,Irregular,10,No,No
+22,154.9,75.0,Regular,15,Yes,No
+21,157.5,49.0,Regular,12,Maybe,Maybe
+23,152.4,37.0,Regular,7,No,No
+21,162.6,42.0,Regular,20,No,No
+22,162.6,40.0,I am not sure,7,No,No
+22,162.6,57.0,I am not sure,20,No,No
+22,162.6,79.0,Irregular,12,No,Maybe
+21,165.1,80.0,Regular,22,Maybe,No
+23,162.6,60.0,Regular,10,No,No
+21,167.6,50.0,Irregular,12,No,No
+22,170.7,63.0,I am not sure,14,Yes,Maybe
+23,163.0,48.5,Irregular,7,Yes,No
+21,149.9,49.0,Regular,12,No,No
+22,160.0,48.0,Regular,20,No,No
+21,152.4,48.0,Regular,7,No,No
+21,154.9,50.0,Regular,15,No,No
+22,160.0,49.7,Irregular,19,No,No
+23,162.6,53.0,Irregular,23,No,Maybe
+21,162.6,60.0,I am not sure,13,No,No
+21,160.0,42.0,Regular,10,Maybe,No
+21,152.4,54.0,Regular,14,No,No
+21,160.0,55.0,Regular,7,No,No
+23,157.5,38.0,Regular,7,No,No
+23,157.0,50.0,Regular,7,Yes,No
+23,161.5,69.0,Regular,10,No,No
+22,158.5,58.0,Regular,18,Yes,No
+23,160.0,62.0,Irregular,15,No,No
+21,152.4,45.0,Regular,27,No,No
+21,162.6,65.0,Regular,7,No,No
+23,167.6,71.0,Regular,15,No,No
+22,161.5,40.0,Regular,19,No,No
+23,129.5,69.0,Regular,7,No,No
+22,167.6,63.0,Regular,7,No,No
+23,167.6,57.0,Regular,7,No,No
+22,164.6,43.0,Regular,17,No,No
+20,162.6,97.0,Regular,13,No,No
+23,170.2,57.0,Regular,7,No,No
+24,152.0,53.0,Irregular,20,No,Yes
+22,147.3,37.0,Regular,11,No,No
+19,152.4,63.0,Regular,31,No,Maybe
+22,157.5,43.0,Regular,15,No,No
+22,162.6,52.0,Regular,10,Maybe,No
+22,162.6,69.0,Regular,12,Yes,No
+23,170.2,63.0,Irregular,16,No,No
+22,160.0,50.0,Regular,26,No,No
+22,165.1,58.0,Regular,10,No,No
+23,152.4,48.0,Regular,7,No,No
+21,167.6,60.0,Regular,11,Maybe,No
+22,162.6,60.0,Regular,10,No,No
+23,162.0,58.0,Regular,15,Yes,No
+23,157.5,49.5,Regular,20,No,No
+22,157.5,80.0,Irregular,26,No,Yes
+23,170.7,75.0,Irregular,20,Yes,Maybe
+21,154.9,48.0,I am not sure,16,No,No
+22,157.5,54.0,I am not sure,7,No,No
+21,170.2,68.0,Regular,29,No,No
+19,160.0,53.0,Regular,7,No,No
+23,165.1,47.0,I am not sure,22,No,No
+22,157.5,51.0,Regular,7,No,No
+22,152.4,53.0,Irregular,10,No,No
+20,154.9,42.0,Regular,13,Yes,No
+22,152.4,53.0,Regular,19,No,No
+21,160.0,49.0,Regular,16,No,No
+22,165.1,80.0,Irregular,21,Maybe,Maybe
+23,170.2,52.0,Regular,23,No,No
+21,172.7,56.0,Irregular,15,No,No
+20,152.0,52.0,Regular,10,No,No
+20,134.6,45.0,Regular,12,Yes,No
+22,165.1,56.0,Irregular,14,No,Maybe
+21,167.6,42.0,Regular,14,No,No
+22,160.0,60.0,Irregular,13,Yes,Yes
+21,154.0,42.0,Regular,7,No,No
+21,162.6,62.0,Regular,12,No,No
+23,157.5,61.0,Irregular,30,No,Maybe
+22,157.5,53.0,Regular,7,No,No
+21,160.0,55.0,Regular,7,No,No
+20,176.8,44.0,Irregular,28,No,Yes
+21,157.5,41.0,Regular,12,No,No
+20,162.6,53.0,I am not sure,30,No,No
+21,172.7,68.0,Regular,12,No,No
+22,167.6,54.0,Regular,19,No,No
+20,152.0,68.0,Irregular,19,No,No
+20,152.4,45.0,Regular,24,No,Maybe
+21,164.6,48.0,Regular,7,No,No
+21,157.5,60.0,Regular,10,No,No
+19,152.4,49.0,Regular,12,No,No
+21,154.9,51.0,Regular,23,No,No
+19,160.0,58.0,Regular,7,No,No
+20,162.6,120.0,Irregular,16,No,Maybe
+19,160.0,45.0,Regular,7,No,No
+20,160.0,41.0,Regular,10,No,No
+21,170.7,67.5,Regular,15,Yes,No
+21,149.4,63.0,Irregular,15,No,Maybe
+22,165.1,58.0,Irregular,13,No,Yes
+23,162.6,68.0,Regular,17,No,No
+25,147.3,45.0,Irregular,14,No,No
+23,170.2,54.0,Regular,11,No,No
+24,165.1,43.0,Regular,18,No,No
+23,167.6,75.0,Regular,7,No,No
+22,170.2,42.0,Regular,18,No,No
+23,152.4,52.0,Regular,12,No,No
+21,167.6,54.0,I am not sure,17,No,No
+23,162.6,55.0,I am not sure,10,No,No
+24,162.6,60.0,Regular,12,No,Maybe
+23,158.5,59.0,Regular,11,No,No
+23,154.9,52.0,Regular,21,Yes,Maybe
+22,162.6,58.0,Irregular,17,Yes,Maybe
+23,154.9,48.0,Regular,12,No,No
+25,165.1,69.0,Regular,15,No,No
+22,167.6,90.0,Irregular,13,No,No
+23,165.1,40.0,Regular,14,No,No
+23,160.0,54.0,Regular,14,No,No
+23,161.5,62.0,Irregular,10,No,Yes
+22,161.5,45.0,Regular,7,No,No
+22,160.0,54.0,Regular,10,No,No
+22,157.5,45.0,Regular,11,No,No
+23,158.5,52.4,Regular,10,No,No
+23,161.0,63.0,Irregular,24,No,Yes
+23,160.0,49.0,Regular,7,Yes,No
+23,167.6,60.0,Regular,7,No,No
+23,161.5,76.0,Regular,7,Maybe,No
+21,164.6,55.0,Regular,11,No,No
+25,160.0,53.0,Regular,19,No,No
+22,160.0,50.0,Irregular,14,No,No
+22,157.5,38.0,Regular,14,Yes,No
+22,158.5,58.0,Irregular,23,Yes,Maybe
+22,167.6,56.0,Regular,12,No,No
+22,158.5,55.0,Irregular,7,No,No
+22,170.2,50.0,Regular,7,No,No
+24,152.4,70.0,Irregular,19,No,No
+19,157.5,45.0,Irregular,17,Maybe,No
+23,154.9,52.0,Regular,14,No,No
+23,152.4,46.0,Irregular,14,Yes,Maybe
+21,158.5,68.0,Regular,11,Yes,Yes
+23,161.3,50.0,Regular,11,Maybe,Maybe
+22,157.5,42.0,I am not sure,31,No,No
+23,157.5,42.0,Regular,11,Yes,No
+23,160.0,56.0,Irregular,17,No,Yes
+24,162.6,75.0,Regular,33,No,No
+22,164.6,50.0,Regular,7,Maybe,No
+24,157.5,49.0,Regular,22,No,No
+22,157.5,67.0,Regular,11,No,No
+23,167.6,67.0,Irregular,22,No,No
+24,152.4,43.0,Regular,10,No,No
+22,176.8,78.0,Regular,18,No,No
+21,162.6,65.0,Regular,7,No,No
+25,161.5,73.0,Regular,12,No,No
+23,149.4,61.0,Regular,16,No,No
+22,167.6,58.0,Regular,7,No,No
+20,172.0,60.0,Regular,31,No,No
+23,154.9,43.0,Irregular,16,No,No
+26,137.2,65.0,Regular,7,No,No
+21,155.4,52.0,Irregular,7,Yes,No
+21,168.0,48.0,Regular,17,Yes,Yes
+22,162.6,69.0,Irregular,13,No,No
+23,149.4,65.0,Irregular,18,No,Maybe
+20,161.0,58.0,Regular,13,No,No
+21,152.4,58.0,Irregular,16,Yes,No
+21,154.9,52.0,Regular,11,No,No
+22,157.5,50.0,Irregular,20,No,Maybe
+22,157.5,57.0,Regular,7,No,No
+22,165.1,45.0,Regular,13,No,No
+22,162.6,57.0,Regular,14,Yes,No
+22,170.2,64.0,Irregular,19,No,No
+21,144.8,40.0,Regular,12,No,No
+19,165.1,70.0,I am not sure,20,Maybe,No
+24,152.4,52.0,Regular,11,No,No
+23,165.1,56.0,Irregular,10,Yes,No
+24,161.5,57.0,Regular,13,No,No
+23,173.0,62.0,Irregular,13,No,Yes
+23,160.0,52.0,Regular,15,No,No
+23,162.6,82.0,Regular,10,No,Maybe
+25,149.9,60.0,Regular,15,No,No
+22,165.1,53.0,I am not sure,22,Maybe,No
+21,162.6,45.0,Irregular,21,No,Maybe
+23,167.6,70.0,Irregular,25,No,No
+22,152.4,68.0,Irregular,19,Yes,Yes
+23,170.2,56.0,Regular,14,No,No
+23,175.3,70.0,Regular,7,No,No
+22,167.6,82.0,Regular,15,Yes,No
+21,149.9,48.0,Regular,23,No,No
+23,162.6,50.0,Regular,7,No,No
+24,165.1,65.0,Irregular,21,No,No
+24,160.0,80.0,Regular,25,Maybe,Maybe
+23,172.7,63.0,Regular,17,No,No
+21,158.5,70.0,Regular,26,Yes,No
+22,162.6,50.0,Regular,7,No,No
+24,157.5,42.0,Regular,24,No,No
+23,157.5,59.0,Regular,15,No,Yes
+22,157.5,48.0,Regular,13,Yes,No
+23,161.5,78.0,Irregular,7,Maybe,Maybe
+23,157.5,69.0,Irregular,10,No,Yes
+22,170.2,58.0,Regular,12,No,No
+24,167.6,54.0,Regular,7,No,No
+23,157.5,50.0,Regular,7,No,No
+23,157.5,62.0,Regular,10,No,No
+23,162.6,48.0,I am not sure,29,No,No
+23,160.0,46.0,Regular,10,No,No
+23,162.6,58.0,Irregular,12,No,No
+23,158.5,56.0,Irregular,18,Maybe,No
+23,160.0,53.0,Regular,23,No,No
+22,155.4,60.0,I am not sure,11,No,Maybe
+23,172.7,78.0,Regular,11,No,No
+23,162.6,50.0,Regular,21,No,No
+22,160.0,45.0,Regular,13,No,No
+22,152.4,55.0,Irregular,11,No,Yes
+23,167.6,50.0,Regular,10,No,No
+23,167.6,60.0,Regular,18,No,Maybe
+23,158.5,50.0,Regular,28,No,No
+23,164.6,47.0,I am not sure,20,Maybe,Maybe
+23,149.9,43.0,Regular,10,No,No
+19,162.6,72.0,Irregular,19,No,Yes
+23,160.0,61.0,Regular,7,No,No
+24,155.4,48.0,Regular,13,No,No
+23,160.0,53.0,I am not sure,7,No,No
+22,162.6,67.0,Regular,7,No,No
+25,160.0,53.0,Regular,20,No,No
+22,157.5,45.0,Irregular,36,Maybe,Maybe
+23,158.5,49.0,Regular,7,No,No
+22,157.5,54.0,Regular,7,No,No
+23,160.0,59.0,Regular,16,No,No
+22,152.4,59.0,Irregular,20,Yes,No
+23,165.1,47.0,Regular,29,No,No
+24,152.4,39.0,I am not sure,15,No,No
+22,160.0,47.0,I am not sure,10,No,Maybe
+23,170.2,49.0,Regular,14,No,No
+22,172.7,58.0,Regular,18,Maybe,No
+22,154.9,52.0,Regular,14,No,No
+22,161.5,64.0,Regular,7,No,No
+22,167.6,58.0,Regular,15,No,No
+23,162.6,45.0,Irregular,28,No,No
+23,160.0,55.0,Regular,15,Yes,No
+22,167.6,50.0,Regular,7,No,No
+24,160.0,55.0,Regular,7,Maybe,No
+23,160.0,60.0,Regular,16,Yes,No
+24,162.6,80.0,Regular,7,No,No
+23,160.0,38.0,Regular,22,No,No
+22,160.0,57.0,Regular,7,No,No
+24,162.6,42.0,Regular,10,No,No
+23,171.0,68.0,Regular,20,No,No
+20,167.6,45.0,Regular,16,Maybe,No
+21,160.0,45.0,Regular,20,No,No
+22,149.4,40.0,Regular,12,Yes,No
+20,159.5,70.0,I am not sure,12,No,No
+20,161.5,57.0,Regular,12,No,No
+22,160.0,42.0,I am not sure,12,No,No
+21,160.0,61.0,Regular,25,Yes,No
+23,162.6,47.0,Irregular,25,Yes,No
+20,152.4,47.0,Regular,12,No,No
+22,157.5,57.0,Irregular,21,No,No
+20,160.0,65.0,Regular,20,Maybe,No
+23,172.7,47.0,Regular,7,No,No
+21,162.6,55.0,Regular,11,No,No
+24,167.6,51.0,Regular,10,No,No
+24,165.1,45.0,Regular,17,No,No
+18,162.0,78.0,Irregular,15,No,Yes
+21,161.5,70.0,Regular,14,No,Yes
+23,152.4,63.0,Irregular,11,Yes,No
+20,154.9,49.0,Regular,17,No,No
+20,160.0,47.0,Regular,31,No,Maybe
+23,158.5,50.0,Regular,14,No,No
+22,172.7,78.0,Regular,36,No,No
+23,170.7,46.0,Regular,7,No,No
+22,164.6,54.0,Regular,7,No,No
+23,154.9,50.0,I am not sure,12,No,No
+21,152.4,40.0,Regular,25,No,No
+22,160.0,42.0,Regular,7,No,No
+21,160.0,51.0,Regular,14,No,No
+20,158.5,75.0,Regular,10,Yes,Maybe
+22,167.6,59.0,Regular,7,No,No
+23,149.9,42.0,Regular,24,No,No
+23,168.9,47.0,Regular,22,No,No
+23,152.4,55.0,Regular,10,No,No
+22,167.6,54.0,Regular,7,No,No
+26,164.6,40.0,Regular,19,No,No
+26,167.6,52.0,Regular,18,No,No
+18,165.1,45.0,I am not sure,15,No,No
+22,158.5,64.0,Regular,18,No,No
+20,167.6,65.0,I am not sure,7,Yes,No
+18,149.4,50.0,Regular,22,No,Maybe
+18,164.6,54.0,Regular,12,No,No
+18,155.1,65.0,Irregular,13,No,Yes
+18,180.0,75.0,Regular,16,Yes,Yes
+23,137.2,80.0,I am not sure,19,No,No
+21,162.6,75.0,Irregular,11,No,Yes
+20,162.6,77.0,Regular,7,Yes,No
+22,164.6,70.0,I am not sure,13,No,No
+21,154.9,66.0,Regular,10,Yes,No
+24,162.6,71.0,I am not sure,13,No,No
+25,154.9,57.0,Regular,12,No,No
+26,165.1,55.0,Regular,17,No,No
+22,167.6,57.0,Regular,16,No,No
+18,162.6,62.0,Regular,33,Maybe,Yes
+26,175.3,80.0,Irregular,23,Yes,Yes
+24,158.5,55.0,Regular,11,No,No
+22,172.7,70.0,Irregular,7,No,Yes
+25,173.7,83.0,I am not sure,23,No,No
+23,137.2,56.0,I am not sure,10,No,No
+23,152.4,40.0,Regular,11,No,No
+23,165.1,62.0,Regular,25,No,No
+22,157.5,59.0,Regular,14,No,No
+24,152.4,43.0,Regular,7,No,No
+23,152.4,39.0,Regular,19,No,No
+23,158.5,53.0,Regular,13,No,No
+24,167.6,52.0,Regular,7,No,No
+23,167.6,76.0,Regular,17,No,No
+23,162.6,65.0,Regular,7,No,No
+23,161.5,54.0,Irregular,10,No,No
+24,158.5,49.0,Regular,10,Yes,No
+22,160.0,40.0,Regular,7,Yes,No
+23,164.6,47.0,Regular,7,No,No
+23,162.6,58.0,Regular,11,No,No
+23,152.4,43.0,Regular,22,No,No
+24,155.1,70.0,Regular,7,No,No
+25,149.9,52.0,Regular,7,No,No
+24,161.0,71.0,Irregular,25,Yes,Yes
+22,161.5,64.0,Regular,15,No,No
+23,164.6,60.0,Regular,23,No,Yes
+24,161.5,67.0,Regular,20,Yes,No
+22,160.0,50.0,Regular,7,No,No
+23,154.9,51.0,Regular,7,No,No
+23,162.6,61.0,Regular,17,No,No
+23,149.9,47.0,Irregular,7,No,No
+22,161.5,45.0,Regular,7,No,No
+23,165.1,53.0,Regular,10,No,No
+23,167.6,54.0,Regular,14,No,Maybe
+23,160.0,45.0,Regular,15,No,Maybe
+22,155.4,50.0,I am not sure,7,No,No
+23,155.1,55.0,Irregular,30,No,No
+23,161.5,44.0,Regular,11,No,No
+22,154.9,55.0,Irregular,10,No,No
+23,162.6,50.0,Regular,10,No,No
+23,167.6,48.0,Regular,13,No,No
+23,152.4,79.0,Regular,14,No,No
+23,173.7,65.0,Regular,18,No,Yes
+22,158.5,58.0,Irregular,15,No,No
+23,149.9,42.0,Irregular,14,No,No
+23,165.1,46.0,Regular,7,No,No
+25,152.4,58.8,Regular,17,No,No
+23,158.5,56.0,Regular,14,No,No
+23,161.5,54.0,Irregular,12,Maybe,Maybe
+22,152.4,44.0,Regular,7,No,No
+20,167.6,62.0,Irregular,10,Yes,Maybe
+25,160.0,65.0,Regular,11,No,No
+20,154.9,55.0,Regular,14,No,No
+19,157.5,55.0,Irregular,20,No,No
+19,157.5,40.0,I am not sure,7,Maybe,Maybe
+18,155.4,58.0,Regular,7,No,No
+19,158.5,42.0,Regular,10,No,No
+19,154.9,52.0,Regular,14,No,No
+19,162.6,40.0,Regular,18,No,No
+18,142.2,51.0,Irregular,17,No,Yes
+21,158.5,52.0,Regular,10,No,No
+19,157.5,37.0,Regular,14,No,No
+19,165.1,60.0,Irregular,22,No,Yes
+18,152.4,60.0,I am not sure,19,No,Yes
+18,152.4,47.0,Regular,20,Maybe,No
+20,157.5,65.0,Regular,12,No,No
+20,152.4,42.0,Regular,19,No,No
+20,160.0,55.0,Regular,7,Yes,No
+19,160.0,46.0,Irregular,20,No,Yes
+18,160.0,53.0,I am not sure,7,No,No
+20,152.4,56.0,Regular,13,No,No
+19,142.2,60.0,Regular,13,No,No
+20,165.1,52.0,Regular,28,No,No
+19,152.4,40.0,I am not sure,12,No,No
+23,165.1,68.0,Regular,7,No,No
+23,160.0,60.0,Regular,12,No,No
+22,160.0,49.0,Irregular,24,No,Maybe
+24,158.5,62.0,Regular,15,No,No
+21,127.0,52.0,Irregular,10,No,Yes
+23,154.9,54.0,I am not sure,10,No,Yes
+23,162.6,46.0,Regular,7,No,No
+24,158.5,56.0,Regular,11,Maybe,Maybe
+20,167.6,47.0,I am not sure,7,No,No
+23,158.5,61.0,Irregular,20,Yes,No
+23,144.8,59.0,I am not sure,7,No,No
+23,172.7,55.0,Regular,7,No,No
+18,157.5,72.0,Irregular,16,Maybe,Yes
+22,165.1,40.0,Regular,10,No,No
+23,167.6,56.0,Irregular,10,No,Yes
+23,149.9,47.0,Regular,7,Yes,No
+22,158.5,53.0,Regular,22,No,No
+23,155.4,49.0,Regular,10,No,No
+23,160.0,53.0,Regular,7,No,No
+24,134.6,65.0,I am not sure,11,Yes,Maybe
+24,164.0,57.0,Regular,16,Yes,No
+23,154.9,45.0,Regular,20,No,No
+26,157.5,59.0,Regular,13,No,No
+23,162.6,60.0,Regular,12,No,No
+23,121.9,39.0,Regular,14,Maybe,No
+23,165.1,59.0,Irregular,11,Yes,No
+25,162.6,65.0,Regular,16,No,No
+25,157.5,46.0,Regular,10,No,No
+25,167.6,55.0,Regular,23,No,No
+25,150.0,42.0,Regular,11,No,Maybe
+21,161.5,51.0,Regular,14,No,No
+25,155.4,60.0,Regular,10,No,No
+23,160.0,48.0,Irregular,15,No,No
+24,157.5,75.0,Regular,18,No,No
+24,162.6,50.0,Regular,7,No,No
+23,167.6,63.0,I am not sure,17,No,No
+22,152.4,65.0,Regular,26,No,Yes
+22,154.9,47.0,Irregular,17,No,Maybe
+24,157.5,58.0,Regular,15,No,No
+23,167.6,42.0,Regular,15,No,No
+22,147.3,55.0,Irregular,23,No,Yes
+23,154.9,42.0,Regular,25,Maybe,No
+23,162.6,50.0,Irregular,12,No,No
+21,179.8,59.0,Regular,11,Yes,No
+23,152.4,50.0,I am not sure,19,No,No
+25,152.4,45.0,Regular,13,No,No
+21,157.5,45.0,Irregular,12,No,No
+23,161.5,72.0,Regular,21,No,No
+22,170.7,57.5,I am not sure,27,Maybe,Maybe
+23,154.9,50.0,Regular,10,No,No
+22,157.5,54.0,Irregular,16,No,Maybe
+19,162.6,46.0,Regular,18,No,No
+24,154.9,40.0,Regular,12,Maybe,No
+23,152.4,58.0,Regular,11,Yes,Yes
+22,144.8,45.0,Regular,12,No,No
+23,164.6,54.0,Regular,7,No,No
+20,152.4,40.0,Irregular,10,No,No
+24,163.0,49.0,Irregular,7,Maybe,Maybe
+23,172.7,49.0,Irregular,7,No,No
+25,161.5,43.0,Regular,10,Yes,No
+23,158.5,55.0,Irregular,13,No,No
+24,152.4,52.0,Regular,22,No,No
+24,160.0,65.0,Regular,7,No,No
+19,152.4,37.0,Regular,12,No,No
+22,162.6,50.0,Regular,17,No,No
+24,161.5,48.0,Regular,7,No,Maybe
+20,160.0,76.0,Regular,10,No,No
+20,160.0,45.0,Irregular,12,No,No
+20,162.6,41.0,Irregular,22,Yes,Yes
+19,157.5,60.0,Regular,7,No,No
+20,162.6,60.0,Regular,7,No,No
+20,152.4,40.0,Regular,7,No,No
+21,152.4,43.0,Irregular,21,No,No
+21,142.2,45.0,Irregular,23,No,Yes
+24,152.4,60.0,Irregular,20,No,Yes
+19,170.7,45.0,Regular,12,No,No
+20,157.5,58.0,Regular,12,No,No
+22,165.1,57.0,Regular,20,No,No
+23,162.6,63.0,Regular,18,No,No
+21,167.6,50.0,Regular,17,Yes,No
+18,158.5,40.0,Irregular,11,No,No
+20,167.6,45.0,Regular,17,No,No
+20,161.5,50.0,I am not sure,7,No,Yes
+21,172.7,70.0,Regular,27,No,No
+22,158.5,41.0,I am not sure,17,No,No
+23,154.9,65.0,Irregular,26,Yes,Yes
+21,152.4,65.0,Regular,12,Yes,No
+23,170.7,43.0,Regular,7,No,No
+23,167.6,75.0,I am not sure,7,No,Maybe
+23,158.5,43.0,Regular,29,No,No
+23,161.5,87.0,Regular,7,No,No
+23,157.5,36.0,Regular,12,No,No
+23,161.5,66.0,Regular,30,No,No
+22,158.5,60.0,Irregular,13,Maybe,Maybe
+22,160.0,71.0,Irregular,12,Yes,Yes
+20,152.4,65.0,Regular,7,No,No
+21,167.6,52.0,I am not sure,11,Yes,No
+22,157.5,50.0,Regular,10,No,No
+22,149.9,53.0,Regular,10,No,No
+21,160.0,45.0,Regular,12,No,No
+22,152.4,50.8,I am not sure,14,No,Maybe
+23,162.6,57.0,I am not sure,18,No,No
+21,157.5,48.0,Regular,7,No,No
+22,157.5,72.0,I am not sure,14,Yes,Yes
+22,165.1,54.0,Regular,7,No,Yes
+20,149.4,44.0,Irregular,17,No,No
+21,167.6,52.0,Regular,18,Yes,No
+23,152.4,50.0,Regular,12,No,No
+22,137.2,55.0,Regular,22,No,No
+24,162.6,49.0,Regular,10,Yes,No
+21,157.5,45.0,Irregular,10,No,No
+18,157.5,72.0,I am not sure,14,No,No
+22,149.4,50.0,Regular,11,No,No
+23,152.4,55.0,Regular,13,No,No
+22,170.2,80.0,Irregular,14,Yes,No
+23,160.0,62.0,Regular,7,No,No
+21,164.6,48.0,Regular,33,Maybe,No
+22,158.5,45.0,Regular,7,Yes,No
+22,158.5,60.0,Regular,10,Yes,No
+20,137.2,48.0,Regular,7,No,No
+23,164.6,50.0,Regular,15,No,No
+22,155.1,36.0,Regular,13,No,No
+23,157.5,66.0,Regular,10,No,No
+21,119.4,61.0,I am not sure,10,No,Maybe
+21,167.6,68.0,Irregular,10,No,No
+22,164.6,65.0,Regular,7,No,No
+23,162.6,55.0,Regular,11,No,No
+22,164.6,40.0,Regular,7,No,No
+22,160.0,55.0,Regular,13,Maybe,No
+22,154.9,45.0,Regular,13,No,No
+22,165.1,60.0,Irregular,7,Yes,No
+22,159.5,45.0,Regular,15,No,No
+20,152.4,40.0,Regular,10,No,No
+22,157.5,50.0,I am not sure,10,No,No
+19,165.1,64.0,Regular,7,Yes,No
+19,149.9,50.0,Irregular,18,No,Yes
+21,127.0,35.0,Regular,13,No,No
+19,157.5,62.0,Irregular,27,No,Maybe
+18,152.4,55.0,Regular,11,Maybe,Maybe
+19,157.5,42.0,Regular,15,No,No
+21,154.9,60.0,Irregular,29,Yes,Yes
+19,167.6,57.0,Regular,27,Maybe,No
+19,161.5,47.0,Regular,7,No,No
+26,162.6,60.0,Regular,11,No,No
+18,162.6,65.0,Irregular,7,Maybe,No
+21,157.0,69.0,Irregular,21,No,No
+21,165.1,63.0,Regular,7,No,No
+19,162.6,54.0,I am not sure,17,Yes,Yes
+21,165.0,74.0,Irregular,22,No,No
+22,160.0,60.0,Regular,21,No,Yes
+20,157.5,50.0,Regular,11,Yes,No
+19,142.2,40.5,I am not sure,13,No,No
+21,161.5,53.0,Irregular,27,Maybe,Yes
+20,167.6,45.0,Regular,11,No,No
+21,164.6,53.0,Irregular,20,No,No
+20,154.9,52.0,Regular,23,No,No
+20,154.9,63.5,I am not sure,12,No,No
+21,176.8,68.0,Regular,17,Yes,No
+20,176.8,65.0,Regular,10,Yes,Yes
+20,152.4,55.0,Regular,14,No,No
+20,164.6,46.0,Irregular,10,No,Maybe
+20,155.4,40.0,Regular,13,Yes,No
+22,152.4,58.0,Irregular,14,No,No
+18,156.2,42.0,Regular,19,Maybe,Maybe
+18,157.5,90.0,I am not sure,7,No,Maybe
+19,160.0,53.0,I am not sure,11,No,No
+20,152.4,47.0,Irregular,24,No,No
+20,162.6,60.0,Regular,10,Maybe,No
+20,137.2,40.0,Irregular,12,Yes,No
+21,157.5,42.0,Regular,26,Yes,No
+20,160.0,47.0,Regular,7,No,No
+20,160.0,65.0,Regular,16,Maybe,No
+25,160.0,70.0,Irregular,17,Yes,Maybe
+20,150.0,56.0,Irregular,7,No,No
+22,152.4,55.0,Irregular,11,No,No
+19,146.3,39.0,Regular,19,No,No
+18,167.6,60.0,Regular,7,No,No
+22,167.6,93.0,Regular,17,Yes,Yes
+19,157.5,48.0,I am not sure,18,No,No
+19,154.9,45.0,Regular,12,Yes,Maybe
+18,164.6,40.0,Regular,11,Yes,No
+21,134.6,49.0,Regular,16,No,No
+20,162.6,72.0,Irregular,31,No,Maybe
+22,160.0,70.0,Regular,21,No,No
+18,160.0,40.0,Regular,7,Yes,No
+22,149.4,100.0,Irregular,27,No,Yes
+19,155.4,49.0,Regular,14,Maybe,No
+23,162.6,49.0,Regular,7,No,No
