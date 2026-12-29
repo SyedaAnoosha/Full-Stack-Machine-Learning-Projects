@@ -1,0 +1,279 @@
+{
+  "scikit_learn": "1.10.0",
+  "answers": {
+    "model": "Logistic Regression",
+    "people": 541,
+    "people_with_pcos": 177,
+    "features": [
+      "age",
+      "cycle_irregular",
+      "weight_gain",
+      "hair_growth",
+      "skin_darkening",
+      "pimples"
+    ],
+    "typical": {
+      "age": 31.0,
+      "cycle_irregular": 0.0,
+      "weight_gain": 0.0,
+      "hair_growth": 0.0,
+      "skin_darkening": 0.0,
+      "pimples": 0.0
+    },
+    "threshold": 0.23,
+    "roc_auc": 0.881,
+    "roc_auc_range": [
+      0.849,
+      0.913
+    ],
+    "recall": 0.849,
+    "precision": 0.638,
+    "false_alarm_rate": 0.234,
+    "groups": [
+      {
+        "from": 0,
+        "to": 10,
+        "pcos": 14,
+        "no_pcos": 175
+      },
+      {
+        "from": 10,
+        "to": 20,
+        "pcos": 9,
+        "no_pcos": 92
+      },
+      {
+        "from": 20,
+        "to": 30,
+        "pcos": 10,
+        "no_pcos": 32
+      },
+      {
+        "from": 30,
+        "to": 40,
+        "pcos": 7,
+        "no_pcos": 19
+      },
+      {
+        "from": 40,
+        "to": 50,
+        "pcos": 10,
+        "no_pcos": 15
+      },
+      {
+        "from": 50,
+        "to": 60,
+        "pcos": 13,
+        "no_pcos": 9
+      },
+      {
+        "from": 60,
+        "to": 70,
+        "pcos": 21,
+        "no_pcos": 9
+      },
+      {
+        "from": 70,
+        "to": 80,
+        "pcos": 24,
+        "no_pcos": 3
+      },
+      {
+        "from": 80,
+        "to": 90,
+        "pcos": 43,
+        "no_pcos": 7
+      },
+      {
+        "from": 90,
+        "to": 100,
+        "pcos": 26,
+        "no_pcos": 3
+      }
+    ]
+  },
+  "scan": {
+    "model": "Logistic Regression",
+    "people": 541,
+    "people_with_pcos": 177,
+    "features": [
+      "age",
+      "cycle_irregular",
+      "weight_gain",
+      "hair_growth",
+      "skin_darkening",
+      "pimples",
+      "follicles_left",
+      "follicles_right"
+    ],
+    "typical": {
+      "age": 31.0,
+      "cycle_irregular": 0.0,
+      "weight_gain": 0.0,
+      "hair_growth": 0.0,
+      "skin_darkening": 0.0,
+      "pimples": 0.0,
+      "follicles_left": 5.0,
+      "follicles_right": 6.0
+    },
+    "threshold": 0.51,
+    "roc_auc": 0.956,
+    "roc_auc_range": [
+      0.936,
+      0.974
+    ],
+    "recall": 0.855,
+    "precision": 0.881,
+    "false_alarm_rate": 0.056,
+    "groups": [
+      {
+        "from": 0,
+        "to": 10,
+        "pcos": 6,
+        "no_pcos": 257
+      },
+      {
+        "from": 10,
+        "to": 20,
+        "pcos": 6,
+        "no_pcos": 46
+      },
+      {
+        "from": 20,
+        "to": 30,
+        "pcos": 5,
+        "no_pcos": 18
+      },
+      {
+        "from": 30,
+        "to": 40,
+        "pcos": 4,
+        "no_pcos": 15
+      },
+      {
+        "from": 40,
+        "to": 50,
+        "pcos": 5,
+        "no_pcos": 8
+      },
+      {
+        "from": 50,
+        "to": 60,
+        "pcos": 8,
+        "no_pcos": 8
+      },
+      {
+        "from": 60,
+        "to": 70,
+        "pcos": 18,
+        "no_pcos": 6
+      },
+      {
+        "from": 70,
+        "to": 80,
+        "pcos": 15,
+        "no_pcos": 1
+      },
+      {
+        "from": 80,
+        "to": 90,
+        "pcos": 22,
+        "no_pcos": 4
+      },
+      {
+        "from": 90,
+        "to": 100,
+        "pcos": 88,
+        "no_pcos": 1
+      }
+    ]
+  },
+  "pakistan": {
+    "model": "Logistic Regression",
+    "people": 570,
+    "people_with_pcos": 61,
+    "features": [
+      "cycle_irregular",
+      "hair_growth",
+      "family_pcos",
+      "bmi"
+    ],
+    "typical": {
+      "cycle_irregular": 0.0,
+      "hair_growth": 0.0,
+      "family_pcos": 0.0,
+      "bmi": 21.1
+    },
+    "threshold": 0.11,
+    "roc_auc": 0.84,
+    "roc_auc_range": [
+      0.782,
+      0.891
+    ],
+    "recall": 0.741,
+    "precision": 0.288,
+    "false_alarm_rate": 0.22,
+    "groups": [
+      {
+        "from": 0,
+        "to": 10,
+        "pcos": 15,
+        "no_pcos": 398
+      },
+      {
+        "from": 10,
+        "to": 20,
+        "pcos": 10,
+        "no_pcos": 54
+      },
+      {
+        "from": 20,
+        "to": 30,
+        "pcos": 6,
+        "no_pcos": 27
+      },
+      {
+        "from": 30,
+        "to": 40,
+        "pcos": 13,
+        "no_pcos": 14
+      },
+      {
+        "from": 40,
+        "to": 50,
+        "pcos": 6,
+        "no_pcos": 3
+      },
+      {
+        "from": 50,
+        "to": 60,
+        "pcos": 3,
+        "no_pcos": 7
+      },
+      {
+        "from": 60,
+        "to": 70,
+        "pcos": 6,
+        "no_pcos": 5
+      },
+      {
+        "from": 70,
+        "to": 80,
+        "pcos": 1,
+        "no_pcos": 1
+      },
+      {
+        "from": 80,
+        "to": 90,
+        "pcos": 0,
+        "no_pcos": 0
+      },
+      {
+        "from": 90,
+        "to": 100,
+        "pcos": 1,
+        "no_pcos": 0
+      }
+    ]
+  }
+}
