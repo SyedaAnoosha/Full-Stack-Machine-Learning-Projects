@@ -1,0 +1,6 @@
+# Tests and training
+-r requirements.txt
+pytest==9.2.0
+httpx==0.29.0
+xgboost==3.5.0
+jupyter

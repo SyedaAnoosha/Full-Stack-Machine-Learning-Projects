@@ -1,69 +1,72 @@
-from fastapi import FastAPI
-from schemas import PCOSPredictionRequest
+import json
+from pathlib import Path
+
 import joblib
-import numpy as np
+import pandas as pd
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+
+from schemas import PakistanRequest, PCOSPrediction, PCOSPredictionRequest
+
+MODEL_DIR = Path(__file__).parent / "models"
 
 app = FastAPI(title="PCOS Risk Predictor")
 
-origins = [
-    "http://localhost:5173",  # Vite default port
-    "http://127.0.0.1:5173",
-]
-
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=origins,
+    allow_origins=[
+        "http://localhost:5173",  # Vite default port
+        "http://127.0.0.1:5173",
+    ],
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-model = joblib.load("models/pcos_model.pkl")
-scaler = joblib.load("models/scaler.pkl")
+# Three saved pipelines: "answers" and "scan" learned from hospital patients in India,
+# "pakistan" from university students in Pakistan. Each one fills gaps, scales and
+# predicts, exactly as it did in the notebook.
+models = joblib.load(MODEL_DIR / "pcos_models.pkl")
+info = json.loads((MODEL_DIR / "model_info.json").read_text())
+
 
 @app.get("/")
 def root():
     return {"status": "PCOS Predictor API is running"}
 
-@app.post("/predict")
-def predict(data: PCOSPredictionRequest):
-    input_data = data.dict()
-    
-    blood_group_map = {
-        "A+": 0,
-        "A-": 1,
-        "B+": 2,
-        "B-": 3,
-        "AB+": 4,
-        "AB-": 5,
-        "O+": 6,
-        "O-": 7
-    }
-    input_data['blood_group'] = blood_group_map.get(input_data['blood_group'], -1)  # default -1 for unknown
-    
-    features = [
-        input_data['age'],
-        input_data['bmi'],
-        input_data['cycle_irregular'],
-        input_data['cycle_length'],
-        input_data['weight_gain'],
-        input_data['hair_growth'],
-        input_data['skin_darkening'],
-        input_data['hair_loss'],
-        input_data['pimples'],
-        input_data['fast_food'],
-        input_data['reg_exercise'],
-        input_data['marriage_years'],
-        input_data['pregnant'],
-        input_data['abortions'],
-        input_data['hip'],
-        input_data['waist'],
-        input_data['waist_hip_ratio'],
-        input_data['blood_group']
-    ]
-    
 
-    prediction = 1  
-    risk_score = 0.78  
-    
-    return {"prediction": prediction, "risk_score": risk_score}
+@app.get("/model")
+def model_details():
+    """Test results, cut-offs and the score groups that the chart is drawn from."""
+    return info
+
+
+def score_person(name: str, data: PCOSPredictionRequest | PakistanRequest) -> dict:
+    about = info[name]
+    features, typical = about["features"], about["typical"]
+    answers = {f: float(getattr(data, f)) for f in features}
+
+    # The first row is the person. Each other row changes one answer to a typical one,
+    # which shows how much that answer moved the score.
+    rows = [answers] + [{**answers, f: typical[f]} for f in features]
+    scores = models[name].predict_proba(pd.DataFrame(rows, columns=features))[:, 1]
+    score = float(scores[0])
+
+    factors = [{"name": f, "effect": round(score - float(s), 4)} for f, s in zip(features, scores[1:])]
+    return {
+        "prediction": int(score >= about["threshold"]),
+        "score": round(score, 4),
+        "threshold": about["threshold"],
+        "model": name,
+        "factors": sorted(factors, key=lambda f: -f["effect"]),
+        "similar": about["groups"][min(int(score * 10), 9)],
+    }
+
+
+@app.post("/predict", response_model=PCOSPrediction)
+def predict(data: PCOSPredictionRequest):
+    return score_person("scan" if data.has_scan else "answers", data)
+
+
+@app.post("/predict/pakistan", response_model=PCOSPrediction)
+def predict_pakistan(data: PakistanRequest):
+    return score_person("pakistan", data)
