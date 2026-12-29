@@ -1,41 +1,116 @@
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/figtree";
+
+/* Solid pink marks people with PCOS. Everything that can be pressed is the deeper berry. */
+:root {
+  --ink: #42122f;
+  --muted: #7d4a65;
+  --berry: #b01f68;
+  --blush: #ffe9f1;
+  --line: #f0b9d0;
+  --edge: #c0809f;
+  --ring: #b56288;
+  --pink: #e8508f;
+  --error: #9c1c1c;
+}
+
+* { box-sizing: border-box; }
+
 body {
   margin: 0;
-  padding-top: 40px;
-  font-family: 'Segoe UI', sans-serif;
-  background-color: #e7bccb;
-  display: flex;
-  align-items: flex-start; 
-  justify-content: center;
-  height: 100vh;
-  box-sizing: border-box;
+  background: var(--blush);
+  color: var(--ink);
+  font: 1.0625rem/1.5 "Figtree Variable", system-ui, sans-serif;
 }
 
 #root {
-  text-align: center;
-  max-width: 500px;
-  width: 100%;
-  background: #ffe4ec;
-  padding: 2rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  color: #333;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 3.5rem) clamp(1rem, 4vw, 2.5rem) 4rem;
 }
 
-input, select {
-  width: 100%;
-  padding: 0.6rem;
-  margin: 0.5rem 0;
-  border-radius: 8px;
-  border: 1px solid #ccc;
+h1, h2, h3 { font-family: "Bricolage Grotesque Variable", system-ui, sans-serif; line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 5.4vw, 3.6rem); font-weight: 750; letter-spacing: -0.025em; margin: 0 0 1rem; max-width: 15ch; }
+h2 { font-size: 1.4rem; font-weight: 700; margin: 0 0 0.75rem; }
+h3 { font-size: 1.05rem; font-weight: 700; margin: 1.4rem 0 0.35rem; }
+p { margin: 0 0 0.75rem; }
+header p { max-width: 62ch; }
+
+main { display: grid; gap: 2.5rem 4rem; margin-top: 2.5rem; }
+@media (min-width: 900px) {
+  main { grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); align-items: start; }
 }
 
-button {
-  background-color: #ff69b4;
-  color: white;
-  padding: 0.6rem 1rem;
-  border: none;
-  border-radius: 8px;
-  font-weight: bold;
-  cursor: pointer;
-  margin-top: 1rem;
+form section { padding-bottom: 1.75rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--line); }
+.numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 1rem; margin-bottom: 0.5rem; }
+.numbers.two { margin-top: 1rem; max-width: 24rem; }
+.field { margin-bottom: 0.5rem; }
+.field > label { display: block; font-weight: 650; margin-bottom: 0.3rem; }
+.hint, .small, figcaption { color: var(--muted); font-size: 0.95rem; }
+.hint { margin-bottom: 0.4rem; }
+
+.with-unit { display: flex; align-items: center; gap: 0.5rem; }
+.with-unit span { color: var(--muted); }
+input[type="number"] {
+  width: 6rem; min-height: 2.9rem; padding: 0.4rem 0.7rem;
+  font: inherit; color: inherit; background: #fff; border: 1.5px solid var(--edge); border-radius: 6px;
 }
+input[aria-invalid="true"] { border-color: var(--error); }
+
+.yes-no { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 1rem; border: 0; padding: 0.55rem 0; margin: 0; min-width: 0; }
+.yes-no legend { float: left; padding: 0; font-weight: 650; }
+.yes-no .hint, .yes-no .field-error { grid-column: 1 / -1; margin: 0.3rem 0 0; }
+.options { display: flex; gap: 0.4rem; }
+.options label { position: relative; cursor: pointer; }
+.options input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.options span { display: grid; place-items: center; min-width: 3.6rem; min-height: 2.75rem; background: #fff; border: 1.5px solid var(--edge); border-radius: 6px; }
+.options input:checked + span { background: var(--berry); border-color: var(--berry); color: #fff; font-weight: 650; }
+
+.places { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.6rem; border: 0; padding: 0; margin: 0 0 2rem; min-width: 0; }
+.places legend { font: 700 1.4rem/1.12 "Bricolage Grotesque Variable", system-ui, sans-serif; padding: 0; margin-bottom: 0.75rem; }
+.places label { position: relative; display: flex; cursor: pointer; }
+.places input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.places span { flex: 1; padding: 0.8rem 1rem; background: #fff; border: 1.5px solid var(--edge); border-radius: 6px; font-size: 0.95rem; }
+.places strong { display: block; font-size: 1.0625rem; }
+.places input:checked + span { background: var(--berry); border-color: var(--berry); color: #fff; }
+.places input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+.check { display: flex; gap: 0.6rem; align-items: center; min-height: 2.75rem; cursor: pointer; }
+.check input { width: 1.3rem; height: 1.3rem; accent-color: var(--berry); flex: none; }
+
+.field-error, .problem { color: var(--error); font-weight: 600; }
+.field-error { font-size: 0.95rem; margin: 0.35rem 0 0; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.9rem; }
+button { min-height: 3rem; padding: 0.5rem 1.4rem; font: inherit; font-weight: 700; color: #fff; background: var(--berry); border: 1.5px solid var(--berry); border-radius: 6px; cursor: pointer; }
+button:hover { background: #8c1551; }
+button.quiet { background: none; color: var(--berry); }
+button.quiet:hover { background: #ffd3e3; }
+button:disabled { opacity: 0.65; cursor: wait; }
+
+:focus-visible, .options input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 2px; }
+.result h2:focus { outline: none; }
+
+.result { margin-bottom: 1.5rem; }
+.result h2 { font-size: 1.9rem; }
+.factors { list-style: none; margin: 0 0 0.5rem; padding: 0; }
+.factors li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.35rem 0; border-bottom: 1px solid var(--line); }
+.factors span:last-child { font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.chart { margin: 0 0 1rem; }
+.chart svg { width: 100%; height: auto; display: block; }
+.dot { fill: none; stroke: var(--ring); stroke-width: 1.2; }
+.dot.pcos { fill: var(--pink); stroke: var(--pink); }
+.axis { stroke: var(--ink); stroke-width: 1.5; }
+.cutoff { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.tick { font-size: 14px; fill: var(--muted); }
+.you { transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.you line { stroke: var(--ink); stroke-width: 3; }
+.you text { font-size: 17px; font-weight: 750; fill: var(--ink); }
+figcaption { display: flex; flex-wrap: wrap; gap: 0.2rem 1.1rem; margin-top: 0.4rem; }
+.key::before { content: ""; display: inline-block; width: 0.7rem; height: 0.7rem; margin-right: 0.4rem; border: 1.5px solid var(--ring); border-radius: 50%; }
+.key.pcos::before { background: var(--pink); border-color: var(--pink); }
+
+summary { cursor: pointer; font-weight: 650; min-height: 2.75rem; display: list-item; padding: 0.5rem 0; }
+
+@media (prefers-reduced-motion: reduce) { .you { transition: none; } }
